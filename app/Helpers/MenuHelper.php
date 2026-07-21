@@ -13,21 +13,6 @@ class MenuHelper
                 'path' => '/',
             ],
             [
-                'icon' => 'calendar',
-                'name' => 'Speakers',
-                'path' => '/calendar',
-            ],
-            [
-                'icon' => 'calendar',
-                'name' => 'Tracks',
-                'path' => '/calendar',
-            ],
-             [
-                'icon' => 'calendar',
-                'name' => 'Malls',
-                'path' => '/calendar',
-            ],
-            [
                 'icon' => 'user-profile',
                 'name' => 'User Profile',
                 'path' => '/profile',
